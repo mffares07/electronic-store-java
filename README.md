@@ -23,6 +23,21 @@ A Java-based electronics store management application developed for COMP 1406 at
 - Model-View-Controller (MVC)
 - Testing and debugging
 
+## Build and Run
+
+### Requirements
+- Java Development Kit (JDK 21)
+
+### Compilation
+Compile all Java source files from the project directory:
+
+    javac *.java
+
+### Execution
+Launch the application:
+
+    java ElectronicStoreApp
+
 ## Project Information
 - University: Carleton University
 - Course: COMP 1406
